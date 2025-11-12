@@ -1,0 +1,11 @@
+indicator,sdg_sector
+population_total,Partnerships / Context (SDG17)
+gdp_per_capita,Decent Work & Growth (SDG8)
+urban_pop_share,Sustainable Cities (SDG11)
+primary_enrollment,Quality Education (SDG4)
+access_electricity,Clean Energy Access (SDG7)
+renewable_energy,Clean Energy Mix (SDG7)
+internet_users,Industry & Infrastructure (SDG9)
+gini_index,Reduced Inequalities (SDG10)
+under5_mortality,Health (SDG3)
+forest_area_share,Life on Land (SDG15)

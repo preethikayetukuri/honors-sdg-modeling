@@ -1,0 +1,30 @@
+
+# R history and session files
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+
+# renv/library
+renv/library/
+renv/staging/
+
+# Packrat (if used)
+packrat/lib*/
+packrat/src/
+
+# MacOS files
+.DS_Store
+
+# Python caches if any
+__pycache__/
+
+# Data outputs that shouldn't be versioned
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Local environment files
+.env
